@@ -82,18 +82,4 @@ Redis Instance
 
 *SSH tools
 
-
-
-
-
-## OTHER STUFFS
-
-#### Some Python tricks and reminders.
-
-#### One member went to Taiwan as exchange-stu.
-
-#### What have you guys leart during the long period?
-
-#### Check the scheduling and planning of everyone.
-
-#### Make an appointment with Mr.Liu next week and bring some sample data.
+---
