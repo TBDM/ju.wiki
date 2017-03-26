@@ -1,5 +1,3 @@
-## TBDM Nota
-
 > Updated: Mar. 26th 2017
 
 ### Fetch Workflow
