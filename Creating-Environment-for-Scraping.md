@@ -33,7 +33,7 @@ The storyboard.
     'score' : int(task[2]),
     'status' : int(task[3]),
     'urlType' : int(task[4]),
-    'fail' : int(task[2]) % 10
+    'fail' : int(task[5])
   }
   ```
 
