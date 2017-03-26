@@ -72,7 +72,7 @@ Redis Instance
 
 **Operating:**
 
-[Slack](tbmining.slack.com) (Android/iOS/PC/Mac/Linux/Web)
+[Slack](https://tbmining.slack.com) (Android/iOS/PC/Mac/Linux/Web)
 
 [Studio 3T](https://studio3t.com/) (PC/Mac/Linux)
 
