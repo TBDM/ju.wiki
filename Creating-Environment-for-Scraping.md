@@ -56,6 +56,8 @@ pip - pyvirtualdisplay (0.2.1)
 
 Xvfb
 
+Firefox
+
 MongoDB Instance
 
 Redis Instance
