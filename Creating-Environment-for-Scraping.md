@@ -54,6 +54,8 @@ pip - selenium (3.3.1)
 
 pip - pyvirtualdisplay (0.2.1)
 
+Xvfb
+
 MongoDB Instance
 
 Redis Instance
