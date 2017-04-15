@@ -1,4 +1,4 @@
-> Updated: Mar. 26th 2017
+> Updated: Mar. 26th, 2017
 
 ### Fetch Workflow
 
