@@ -80,7 +80,7 @@ Redis Instance
 
 [Studio 3T](https://studio3t.com/) (PC/Mac/Linux)
 
-[Medis](http://getmedis.com/) (Mac) / [RDM](https://redisdesktop.com/) (Linux/Windows/Mac)
+[Medis](http://getmedis.com/) (Mac, Archlinux) / [RDM](https://redisdesktop.com/) (Linux/Windows/Mac)
 
 *FTP Tools
 
